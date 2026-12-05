@@ -19,6 +19,12 @@
     "magento/module-config": "*",
     "magento/module-eav": "*"
   },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://repo.mage-os.org/"
+    }
+  ],
   "autoload": {
     "files": [
       "registration.php"
